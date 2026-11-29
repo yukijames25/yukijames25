@@ -37,6 +37,7 @@
 | AI に CAD（STEP）を直させたいが、正しいか確かめられない | [**kensun**](https://github.com/yukijames25/kensun)：依頼どおりか・ほかを壊していないかを数値で判定 | 正しい編集 12/12 合格・誤報0、仕込んだ誤り 16/16 検出、穴位置 0.06 mm のずれも検出 |
 | スプレッドシートの在庫表が、入力ミスでいつの間にか狂う | [**zaikoban**](https://github.com/yukijames25/zaikoban)：入庫・出庫を検査してから台帳に足す Apps Script | 期末在庫 30/30、仕込んだ入力ミス 13/13 検出・誤停止 0、店主役の AI 43/45 → 45/45 |
 | AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
+| 美容室で、なりたい髪型をうまく伝えられない | [**kamigata**](https://github.com/yukijames25/kamigata)：写真の上の線を「鎖骨下 2cm」などの言葉にしたオーダー票（[すぐ試せる](https://yukijames25.github.io/kamigata/)） | 代役テスト 5/5、目印の押し直しのずれ 最大 0.24cm、外への通信 0 件 |
 
 ## 🤖 AI駆動開発の進め方
 
@@ -162,6 +163,18 @@ AI が編集した STEP ファイルを、元のファイルと編集仕様で�
 Google スプレッドシートの在庫表で、在庫より多い出庫・二重入力・単位の違い・棚卸の打ち間違いを、在庫に入れる前に止める。行は消さず、誰が・いつ・いくつからいくつに、を残す。<br>
 <sub>Stop wrong entries before they reach your stock count, in Google Sheets.</sub><br>
 <sub>Apps Script・Google スプレッドシート・追記だけの台帳</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/kamigata"><img src="https://raw.githubusercontent.com/yukijames25/kamigata/main/assets/hero.png" alt="kamigata"></a>
+</td>
+<td width="50%" valign="top">
+
+**[kamigata](https://github.com/yukijames25/kamigata)**<br>
+自分の写真の上で長さ・前髪・段の線を動かし、「鎖骨下 2cm（セミロング）」「眉上 1cm・ぱっつん」のような美容室の言葉にして 1 枚の票にする。「これより短くしない線」も引ける。写真は送らず、保存もしない。<br>
+<sub>Turn lines on your photo into a haircut order sheet. Your photo never leaves the device.</sub><br>
+<sub>1枚の HTML・通信なし・[ブラウザで試す](https://yukijames25.github.io/kamigata/)</sub>
 </td>
 </tr>
 </table>
