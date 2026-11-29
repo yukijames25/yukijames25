@@ -38,6 +38,7 @@
 | スプレッドシートの在庫表が、入力ミスでいつの間にか狂う | [**zaikoban**](https://github.com/yukijames25/zaikoban)：入庫・出庫を検査してから台帳に足す Apps Script | 期末在庫 30/30、仕込んだ入力ミス 13/13 検出・誤停止 0、店主役の AI 43/45 → 45/45 |
 | AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
 | 美容室で、なりたい髪型をうまく伝えられない | [**kamigata**](https://github.com/yukijames25/kamigata)：写真の上の線を「鎖骨下 2cm」などの言葉にしたオーダー票（[すぐ試せる](https://yukijames25.github.io/kamigata/)） | 代役テスト 5/5、目印の押し直しのずれ 最大 0.24cm、外への通信 0 件 |
+| 給与明細の数字が正しいか、自分では確かめられない | [**kyuyo-check**](https://github.com/yukijames25/kyuyo-check)：最低賃金・割増率・社会保険料率と突き合わせ、計算式と出典を付ける（[すぐ試せる](https://yukijames25.github.io/kyuyo-check/)） | 架空の明細 5 件に入れた差 6/6 検出・誤報0、最低賃金 47 都道府県を厚労省の表と照合 |
 
 ## 🤖 AI駆動開発の進め方
 
@@ -175,6 +176,18 @@ Google スプレッドシートの在庫表で、在庫より多い出庫・二�
 自分の写真の上で長さ・前髪・段の線を動かし、「鎖骨下 2cm（セミロング）」「眉上 1cm・ぱっつん」のような美容室の言葉にして 1 枚の票にする。「これより短くしない線」も引ける。写真は送らず、保存もしない。<br>
 <sub>Turn lines on your photo into a haircut order sheet. Your photo never leaves the device.</sub><br>
 <sub>1枚の HTML・通信なし・[ブラウザで試す](https://yukijames25.github.io/kamigata/)</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/kyuyo-check"><img src="https://raw.githubusercontent.com/yukijames25/kyuyo-check/main/assets/hero.png" alt="kyuyo-check"></a>
+</td>
+<td width="50%" valign="top">
+
+**[kyuyo-check](https://github.com/yukijames25/kyuyo-check)**<br>
+アルバイト・会社員が、自分の給与明細を最低賃金（令和8年度）・残業や深夜の割増率・雇用保険・協会けんぽ・所得税の算式と突き合わせる。どの結果にも計算式と出典を付け、近似は近似と書き、「会社に確認すること」を出す。<br>
+<sub>Check your own payslip against official 2026 rates, with the formula and source for every line.</sub><br>
+<sub>1枚の HTML・通信なし・依存なしの JS コア・[ブラウザで試す](https://yukijames25.github.io/kyuyo-check/)</sub>
 </td>
 </tr>
 </table>
