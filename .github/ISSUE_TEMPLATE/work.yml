@@ -1,0 +1,43 @@
+name: お仕事のご相談 / Work inquiry
+description: 小さな道具づくり・業務の自動化・AI 活用のご相談
+title: "[ご相談] "
+labels: ["ご相談"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        ご相談ありがとうございます。**この内容は誰でも読める形で公開されます。**
+        会社名・お名前・連絡先・社内のデータなどは書かず、困りごとの概要だけで大丈夫です。
+        詳しいお話は、こちらからご連絡の方法をお返しします（クラウドソーシングのメッセージなど、非公開の場で）。
+        This issue is public. Please describe the problem only; no names, contacts or internal data.
+  - type: textarea
+    id: problem
+    attributes:
+      label: 困っていること / The problem
+      description: いまどんな作業に時間がかかっているか、何が起きると困るか
+      placeholder: 例）毎月、Excel の申請書50件を手で転記していて、2日かかる
+    validations:
+      required: true
+  - type: dropdown
+    id: kind
+    attributes:
+      label: 近いもの / Closest category
+      options:
+        - Excel・スプレッドシート・Google Workspace の自動化
+        - データの変換・照合（文字コード・古いシステムのデータなど）
+        - 生成 AI の業務への組み込み（個人情報の扱いを含む）
+        - PC・クラウドの設定の点検、報告書づくり
+        - 小さな Web アプリ・社内ツール
+        - その他
+    validations:
+      required: true
+  - type: input
+    id: timing
+    attributes:
+      label: 時期のめやす / Timing
+      placeholder: 例）1か月以内、急ぎではない
+  - type: input
+    id: budget
+    attributes:
+      label: ご予算のめやす（任意） / Budget (optional)
+      placeholder: 例）5万円以内、まずは相談だけ

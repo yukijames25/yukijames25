@@ -10,11 +10,12 @@
   .card { position:absolute; inset:0;
     background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
     background-size: 36px 36px; background-position:-1px -1px; }
-  .left { position:absolute; left:90px; top:88px; }
+  .left { position:absolute; left:90px; top:62px; }
   .name { font-size:96px; font-weight:900; color:var(--ink); letter-spacing:-0.03em; line-height:1; }
   .name span { color:var(--green); }
-  .tag { margin-top:26px; font-size:36px; font-weight:900; color:var(--ink); }
-  .sub { margin-top:14px; font-size:22px; color:var(--sub); letter-spacing:.02em; }
+  .tag { margin-top:24px; font-size:29px; font-weight:900; color:var(--ink); width:760px; }
+  .sub { margin-top:12px; font-size:18px; color:var(--sub); letter-spacing:.01em; width:760px; }
+  .open { display:inline-block; margin-top:22px; font-size:24px; font-weight:800; color:#fff; background:var(--green); border-radius:30px; padding:8px 22px; }
   .tiles { position:absolute; right:80px; top:70px; display:flex; gap:22px; }
   .tile { width:200px; height:270px; border:3px solid var(--ink); border-radius:16px; background:#fff; box-shadow:8px 8px 0 var(--grid);
           display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:22px 0 18px; box-sizing:border-box; }
@@ -39,8 +40,9 @@
   <div class="card">
     <div class="left">
       <div class="name">Yuki<span>Dev</span></div>
-      <div class="tag">日本の「めんどう」を、AIと小さな道具で。</div>
-      <div class="sub">Small tools that let AI agents handle Japan's messy real-world data.</div>
+      <div class="tag">AI駆動開発で、現場の「めんどう」を小さな道具に。</div>
+      <div class="sub">AI-driven development: research → build → test with AI stand-ins → measure</div>
+      <div class="open">📮 案件のご相談、受付中 / Open to work</div>
     </div>
     <div class="tiles">
       <div class="tile"><div class="lbl">masume</div>

@@ -1,18 +1,54 @@
 <p align="center">
-  <img src="assets/banner.png" alt="YukiDev — 日本の「めんどう」を、AIと小さな道具で。" width="100%">
+  <img src="assets/banner.png" alt="YukiDev — AI駆動開発で、現場の「めんどう」を小さな道具に。案件のご相談、受付中" width="100%">
 </p>
 
 <p align="center">
-  大学生です。日本の現場に残る「めんどう」な形式を、AI エージェントが扱えるようにする小さな道具を作っています。<br>
-  <sub>A university student building small, dependency-free tools that let AI agents handle Japan's messy real-world formats.</sub>
+  大学生です。<b>AI駆動開発</b>で、学校・診療所・自治体・大学などの現場に残る「めんどう」を、小さな道具にしています。<br>
+  作る前に調べ、AI に作らせ、<b>利用者役の AI に使わせて、数字で確かめる</b>ところまでを一人で回します。<br>
+  <sub>A university student doing AI-driven development: I turn real-world chores into small tools — research, build with AI, test with AI stand-in users, and measure.</sub>
+</p>
+
+<p align="center">
+  <a href="https://github.com/yukijames25/yukijames25/issues/new?template=work.yml"><img src="https://img.shields.io/badge/📮_案件のご相談-受付中-2f8f6b?style=for-the-badge" alt="案件のご相談 受付中"></a>
 </p>
 
 <p align="center">
   <a href="https://zenn.dev/yukidev25"><img src="https://img.shields.io/badge/Zenn-yukidev25-3EA8FF?style=flat-square&logo=zenn&logoColor=white" alt="Zenn"></a>
-  <img src="https://img.shields.io/badge/Python-stdlib%20only-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
-  <img src="https://img.shields.io/badge/Claude%20Code-skills%20%2B%20MCP-D97757?style=flat-square" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Claude%20Code-AI駆動開発-D97757?style=flat-square" alt="Claude Code">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python">
+  <img src="https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=flat-square&logo=google&logoColor=white" alt="Google Apps Script">
+  <img src="https://img.shields.io/badge/PowerShell-5391FE?style=flat-square&logo=powershell&logoColor=white" alt="PowerShell">
+  <img src="https://img.shields.io/badge/JavaScript-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/TypeScript-React-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 </p>
+
+## 🧰 こんな困りごとを、小さな道具で解決します
+
+| 困りごと | つくったもの | 確かめた数字 |
+|---|---|---|
+| Excel・方眼紙の申請書への転記や記入が手作業 | [**masume**](https://github.com/yukijames25/masume)：様式を壊さずに AI が記入 | 正しい欄に入った事実 19/19 → 20/20、黙った誤記入 1 → 0 |
+| 古いシステムのデータ（文字コード・固定長・COBOL）を扱いたい | [**kanjiframe**](https://github.com/yukijames25/kanjiframe)：EBCDIC の日本語を変換・照合 | 移行担当役のつまずき 10 → 3 → 1 件 |
+| 規則の文書と実データの照合を自動にしたい | [**tannimap**](https://github.com/yukijames25/tannimap)：便覧から規則を作り、単位を照合 | AI が作った規則と正解の一致 100%（3大学） |
+| Google フォーム・ドライブの共有ミスを先に見つけたい | [**miemie**](https://github.com/yukijames25/miemie)：読み取り専用の点検スクリプト | 正解表33件で誤報0、先生役の判断 15/17 → 12/12 |
+| PC の設定を点検して、報告書や依頼文まで作りたい | [**kenshin**](https://github.com/yukijames25/kenshin)：厚労省チェックリストの番号で点検 | 正解表 114/114、実機の PC でも確認 |
+| 個人情報を守りながら生成 AI を業務に使いたい | [**nanashi**](https://github.com/yukijames25/nanashi)：名簿で名前を伏せて戻す（[すぐ試せる](https://yukijames25.github.io/nanashi/)） | 名前が残った文章 7/10 → 初見のデータで 3/8・0/4 → さらに修正 |
+| AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
+
+## 🤖 AI駆動開発の進め方
+
+1. **作る前に調べる** — 困りごとの証拠と既存の道具を調べ、「作らない理由」を先に探します（今日も候補を10個以上捨てています）
+2. **AI と小さく作る** — 読み取り専用・通信なしなど、安全側に倒して作ります
+3. **利用者役の AI に使わせる** — 実際の依頼と資料だけを渡し、つまずいた所を直して、測り直します
+4. **数字で残す** — 上の表のように、確かめた結果を README と [Zenn](https://zenn.dev/yukidev25) に書きます
+
+<sub>Research first, build small with AI, let a stand-in user (an AI given only a real request) use it, fix where it stumbled, and measure again.</sub>
+
+## 📮 お仕事のご相談
+
+Excel・Google Workspace の自動化、データの変換・照合、生成 AI の業務への組み込み、PC や設定の点検、小さな社内ツールなどのご相談を受け付けています。
+
+- **[ご相談フォーム（GitHub Issue）](https://github.com/yukijames25/yukijames25/issues/new?template=work.yml)** — 公開される場なので、困りごとの概要だけを書いてください。詳しいお話は非公開の場でうかがいます。
+- **クラウドソーシング** — プロフィールを準備中です。
 
 ## 🛠 Projects
 
@@ -46,11 +82,6 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 📝 [Zenn](https://zenn.dev/yukidev25/articles/ee3d255560f0d8)
 </td>
 </tr>
-</table>
-
-### 🔒 現場の個人情報を守る道具
-
-<table>
 <tr>
 <td width="33%" valign="top">
 <a href="https://github.com/yukijames25/miemie"><img src="https://raw.githubusercontent.com/yukijames25/miemie/main/assets/hero.png" alt="miemie"></a>
@@ -75,12 +106,10 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 **[nanashi](https://github.com/yukijames25/nanashi)**<br>
 名簿で児童・利用者の名前を伏せて AI に聞き、回答を元の名前に戻す。<br>
 <sub>Mask names from your roster before pasting into AI, then restore.</sub><br>
-<sub>1枚の HTML・通信なし</sub>
+<sub>1枚の HTML・通信なし・[ブラウザで試す](https://yukijames25.github.io/nanashi/)</sub>
 </td>
 </tr>
 </table>
-
-### 🧩 AI と作るための道具
 
 <table>
 <tr>
@@ -90,27 +119,12 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 <td width="50%" valign="top">
 
 **[kumitate](https://github.com/yukijames25/kumitate)**<br>
-ソフトの構成をパネルと矢印で設計し、そのまま Claude Code に部品ごとに作らせる・直させる。担当外のファイルを触ったら知らせる。<br>
-<sub>Design as panels and arrows, then let Claude Code build or fix each part.</sub><br>
+ソフトの構成をパネルと矢印で設計し、そのまま Claude Code に部品ごとに作らせる・直させる。担当外への書き込みは書く前に止め、設計書や Kiro・Spec Kit 形式にも書き出す。<br>
+<sub>Design as panels and arrows, then let Claude Code build or fix each part, with a write guard.</sub><br>
 <sub>Node.js（依存なし）・Claude Code・ローカルの Web 画面</sub>
 </td>
 </tr>
 </table>
-
-## 📐 How I build
-
-作る前に調べます。作ったら「利用者役の AI」に実際の依頼だけを渡して使わせ、つまずいた所を直して測り直しています。
-
-| | 確かめたこと | 結果 |
-|---|---|---|
-| **masume** | 実在の役所の様式に、上司の口頭の依頼どおり記入できるか | 正しい欄に入った事実 19/19 → 20/20、黙って誤記入 1 → 0 |
-| **kanjiframe** | 移行エンジニア役が、仕込んだデータの問題を見つけられるか | つまずき 10 → 3 → 1 件、問題の検出 3/4 → 4/4 |
-| **tannimap** | AI が初めて見る3大学の公開資料から、正しい規則を作れるか | 落とし穴 6/6・9/9・8/8、正解との一致 100% |
-| **miemie** | 先生役が、点検結果だけを見て、直すもの・残すものを正しく判断できるか | 正しく判断できた行 15/17 → 9/11 → 12/12、正解表 33件で誤報 0 |
-| **kenshin** | 事務長・薬剤師・院長役が、報告書だけでチェックリストを埋め、事業者に頼めるか | 設定の「いいえ」を全部見抜けた 3回とも、迷った点 9 → 6 → 6、正解表 114/114 |
-| **nanashi** | 先生役が自分で書いた名簿と文章で、名前が漏れないか | 名前が残った文章 7/10 → 初見のデータで 3/8・0/4 → 直して残る形は確認表示に出す |
-
-<sub>Research first, then let a stand-in user (an AI given only a real request) use the tool, fix where it stumbled, and measure again.</sub>
 
 ## 🌱 Other things I made
 
