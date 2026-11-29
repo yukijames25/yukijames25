@@ -22,7 +22,7 @@
 <a href="https://github.com/yukijames25/masume"><img src="https://raw.githubusercontent.com/yukijames25/masume/main/assets/hero.png" alt="masume"></a>
 
 **[masume](https://github.com/yukijames25/masume)**<br>
-Excel方眼紙（神エクセル）の申請書を、AI が**壊さずに**読み書きする。<br>
+Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書きする。<br>
 <sub>Fill Japanese grid-style Excel forms without breaking them.</sub><br>
 <sub>Python・MCP・Claude Code スキル・ブラウザ版</sub><br>
 📝 [Zenn](https://zenn.dev/yukidev25/articles/fe349484127386)
@@ -50,17 +50,17 @@ Excel方眼紙（神エクセル）の申請書を、AI が**壊さずに**読�
 
 ## 📐 How I build
 
-作る前に調べ、作ったら「利用者役の AI」に実際の依頼だけを渡して使わせ、つまずいた所を直して測り直しています。
+作る前に調べます。作ったら「利用者役の AI」に実際の依頼だけを渡して使わせ、つまずいた所を直して測り直しています。
 
 | | 確かめたこと | 結果 |
 |---|---|---|
 | **masume** | 実在の役所の様式に、上司の口頭の依頼どおり記入できるか | 正しい欄に入った事実 19/19 → 20/20、黙って誤記入 1 → 0 |
 | **kanjiframe** | 移行エンジニア役が、仕込んだデータの問題を見つけられるか | つまずき 10 → 3 → 1 件、問題の検出 3/4 → 4/4 |
-| **tannimap** | 初めて見る AI が、3大学の公開資料から正しい規則を作れるか | 落とし穴 6/6・9/9・8/8、正解との一致 100% |
+| **tannimap** | AI が初めて見る3大学の公開資料から、正しい規則を作れるか | 落とし穴 6/6・9/9・8/8、正解との一致 100% |
 
 <sub>Research first, then let a stand-in user (an AI given only a real request) use the tool, fix where it stumbled, and measure again.</sub>
 
 ## 🌱 Other things I made
 
-- **[worthit](https://github.com/yukijames25/worthit)** — 満足度（👍/👎）から未来の買い物を最適化する家計簿。React 19 + Supabase。[Live demo](https://worthit-sigma.vercel.app)
+- **[worthit](https://github.com/yukijames25/worthit)** — 満足度（👍/👎）から、これからの買い物を最適化する家計簿。React 19 + Supabase。[Live demo](https://worthit-sigma.vercel.app)
 - **[groovebot](https://github.com/yukijames25/groovebot)** — アカペラや鼻歌に合わせてノるロボット。まずシミュレーターで、あとで実機へ。Python
