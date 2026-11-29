@@ -35,6 +35,7 @@
 | 個人情報を守りながら生成 AI を業務に使いたい | [**nanashi**](https://github.com/yukijames25/nanashi)：名簿で名前を伏せて戻す（[すぐ試せる](https://yukijames25.github.io/nanashi/)） | 名前が残った文章 7/10 → 初見のデータで 3/8・0/4 → さらに修正 |
 | ロボットのシミュレーション結果を、AI 任せにせず確かめたい | [**korobanu**](https://github.com/yukijames25/korobanu)：MuJoCo の結果を解析解と照合し、CAD 書き出しのミスを監査 | 転倒角の誤差 最大 0.11°、仕込んだ不具合 6/6 検出、Claude Code への依頼 3/3 |
 | AI に CAD（STEP）を直させたいが、正しいか確かめられない | [**kensun**](https://github.com/yukijames25/kensun)：依頼どおりか・ほかを壊していないかを数値で判定 | 正しい編集 12/12 合格・誤報0、仕込んだ誤り 16/16 検出、穴位置 0.06 mm のずれも検出 |
+| スプレッドシートの在庫表が、入力ミスでいつの間にか狂う | [**zaikoban**](https://github.com/yukijames25/zaikoban)：入庫・出庫を検査してから台帳に足す Apps Script | 期末在庫 30/30、仕込んだ入力ミス 13/13 検出・誤停止 0、店主役の AI 43/45 → 45/45 |
 | AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
 
 ## 🤖 AI駆動開発の進め方
@@ -149,6 +150,18 @@ MuJoCo で試したロボット設計（転倒角・アームの届く範囲・�
 AI が編集した STEP ファイルを、元のファイルと編集仕様で突き合わせ、依頼どおりか・頼んでいない部分が変わっていないかを数値で判定する。問題の場所は図に×で示す。<br>
 <sub>Verify that an edited STEP file does what was asked — and nothing else.</sub><br>
 <sub>Python・OpenCASCADE（build123d）・Claude Code スキル</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/zaikoban"><img src="https://raw.githubusercontent.com/yukijames25/zaikoban/main/assets/hero.png" alt="zaikoban"></a>
+</td>
+<td width="50%" valign="top">
+
+**[zaikoban](https://github.com/yukijames25/zaikoban)**<br>
+Google スプレッドシートの在庫表で、在庫より多い出庫・二重入力・単位の違い・棚卸の打ち間違いを、在庫に入れる前に止める。行は消さず、誰が・いつ・いくつからいくつに、を残す。<br>
+<sub>Stop wrong entries before they reach your stock count, in Google Sheets.</sub><br>
+<sub>Apps Script・Google スプレッドシート・追記だけの台帳</sub>
 </td>
 </tr>
 </table>
