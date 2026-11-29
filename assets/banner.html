@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<title>profile banner</title>
+<!-- Source of assets/banner.png. Render: msedge --headless --screenshot=banner.png --window-size=1600,420 --force-device-scale-factor=2 banner.html -->
+<style>
+  :root { --paper:#fbfaf6; --ink:#1d2327; --sub:#5f6a70; --grid:#e6e3da; --green:#2f8f6b; --short:#d1492e; --dark:#0c1410; }
+  html, body { margin:0; width:1600px; height:420px; overflow:hidden; background:var(--paper); font-family:"Noto Sans JP","Yu Gothic",sans-serif; }
+  .card { position:absolute; inset:0;
+    background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
+    background-size: 36px 36px; background-position:-1px -1px; }
+  .left { position:absolute; left:90px; top:88px; }
+  .name { font-size:96px; font-weight:900; color:var(--ink); letter-spacing:-0.03em; line-height:1; }
+  .name span { color:var(--green); }
+  .tag { margin-top:26px; font-size:36px; font-weight:900; color:var(--ink); }
+  .sub { margin-top:14px; font-size:22px; color:var(--sub); letter-spacing:.02em; }
+  .tiles { position:absolute; right:80px; top:70px; display:flex; gap:22px; }
+  .tile { width:200px; height:270px; border:3px solid var(--ink); border-radius:16px; background:#fff; box-shadow:8px 8px 0 var(--grid);
+          display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:22px 0 18px; box-sizing:border-box; }
+  .tile .lbl { font-size:22px; font-weight:800; color:var(--ink); font-family:"Cascadia Mono",Consolas,monospace; }
+  .tile .what { font-size:16px; color:var(--sub); }
+  /* masume: cells with one selected */
+  .cells { display:flex; margin-top:8px; }
+  .cells i { width:30px; height:42px; border:2px solid var(--ink); margin-left:-2px; display:block; background:#fff; }
+  .cells i.on { border:5px solid var(--green); margin:-3px 0 -3px -5px; width:32px; height:46px; position:relative; z-index:2; }
+  /* kanjiframe: dark terminal with 0E kanji 0F */
+  .term { width:164px; height:120px; background:var(--dark); border-radius:10px; display:flex; align-items:center; justify-content:center; gap:4px;
+          font-family:"Cascadia Mono",Consolas,monospace; color:#4fd68a; font-size:15px; font-weight:700; }
+  .term b { color:#eef3ef; font-family:"Noto Sans JP",sans-serif; font-size:26px; padding:4px 6px; border:2px solid #4fd68a; border-radius:6px; }
+  /* tannimap: bars */
+  .bars { width:160px; }
+  .bars div { height:14px; border-radius:7px; background:#efece5; margin:12px 0; position:relative; overflow:hidden; }
+  .bars div i { position:absolute; left:0; top:0; bottom:0; border-radius:7px; background:var(--green); }
+  .bars div i.s { background:var(--short); }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="left">
+      <div class="name">Yuki<span>Dev</span></div>
+      <div class="tag">日本の「めんどう」を、AIと小さな道具で。</div>
+      <div class="sub">Small tools that let AI agents handle Japan's messy real-world data.</div>
+    </div>
+    <div class="tiles">
+      <div class="tile"><div class="lbl">masume</div>
+        <div class="cells"><i></i><i></i><i class="on"></i><i></i><i></i></div>
+        <div class="what">Excel方眼紙に記入</div></div>
+      <div class="tile"><div class="lbl">kanjiframe</div>
+        <div class="term">0E<b>漢字</b>0F</div>
+        <div class="what">ホストの日本語を読む</div></div>
+      <div class="tile"><div class="lbl">tannimap</div>
+        <div class="bars"><div><i style="width:100%"></i></div><div><i class="s" style="width:35%"></i></div><div><i style="width:80%"></i></div><div><i class="s" style="width:60%"></i></div></div>
+        <div class="what">便覧で単位を照合</div></div>
+    </div>
+  </div>
+</body>
+</html>
