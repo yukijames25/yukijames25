@@ -4,8 +4,9 @@
 <meta charset="utf-8">
 <title>profile banner</title>
 <!-- Source of assets/banner.png. Render: msedge --headless --screenshot=banner.png --window-size=1600,420 --force-device-scale-factor=2 banner.html -->
+<!-- 2026-11-30: main products (worthit, SHIORI) first; the small tools are one tile. -->
 <style>
-  :root { --paper:#fbfaf6; --ink:#1d2327; --sub:#5f6a70; --grid:#e6e3da; --green:#2f8f6b; --short:#d1492e; --dark:#0c1410; }
+  :root { --paper:#fbfaf6; --ink:#1d2327; --sub:#5f6a70; --grid:#e6e3da; --green:#2f8f6b; --pink:#ff2e83; --teal:#0e7c74; --red:#e5484d; }
   html, body { margin:0; width:1600px; height:420px; overflow:hidden; background:var(--paper); font-family:"Noto Sans JP","Yu Gothic",sans-serif; }
   .card { position:absolute; inset:0;
     background-image: linear-gradient(var(--grid) 1px, transparent 1px), linear-gradient(90deg, var(--grid) 1px, transparent 1px);
@@ -13,47 +14,68 @@
   .left { position:absolute; left:90px; top:62px; }
   .name { font-size:96px; font-weight:900; color:var(--ink); letter-spacing:-0.03em; line-height:1; }
   .name span { color:var(--green); }
-  .tag { margin-top:24px; font-size:29px; font-weight:900; color:var(--ink); width:760px; }
-  .sub { margin-top:12px; font-size:18px; color:var(--sub); letter-spacing:.01em; width:760px; }
-  .open { display:inline-block; margin-top:22px; font-size:24px; font-weight:800; color:#fff; background:var(--green); border-radius:30px; padding:8px 22px; }
-  .tiles { position:absolute; right:80px; top:70px; display:flex; gap:22px; }
-  .tile { width:200px; height:270px; border:3px solid var(--ink); border-radius:16px; background:#fff; box-shadow:8px 8px 0 var(--grid);
-          display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:22px 0 18px; box-sizing:border-box; }
-  .tile .lbl { font-size:22px; font-weight:800; color:var(--ink); font-family:"Cascadia Mono",Consolas,monospace; }
-  .tile .what { font-size:16px; color:var(--sub); }
-  /* masume: cells with one selected */
-  .cells { display:flex; margin-top:8px; }
-  .cells i { width:30px; height:42px; border:2px solid var(--ink); margin-left:-2px; display:block; background:#fff; }
-  .cells i.on { border:5px solid var(--green); margin:-3px 0 -3px -5px; width:32px; height:46px; position:relative; z-index:2; }
-  /* kanjiframe: dark terminal with 0E kanji 0F */
-  .term { width:164px; height:120px; background:var(--dark); border-radius:10px; display:flex; align-items:center; justify-content:center; gap:4px;
-          font-family:"Cascadia Mono",Consolas,monospace; color:#4fd68a; font-size:15px; font-weight:700; }
-  .term b { color:#eef3ef; font-family:"Noto Sans JP",sans-serif; font-size:26px; padding:4px 6px; border:2px solid #4fd68a; border-radius:6px; }
-  /* tannimap: bars */
-  .bars { width:160px; }
-  .bars div { height:14px; border-radius:7px; background:#efece5; margin:12px 0; position:relative; overflow:hidden; }
-  .bars div i { position:absolute; left:0; top:0; bottom:0; border-radius:7px; background:var(--green); }
-  .bars div i.s { background:var(--short); }
+  .tag { margin-top:24px; font-size:29px; font-weight:900; color:var(--ink); width:720px; line-height:1.45; }
+  .sub { margin-top:10px; font-size:18px; color:var(--sub); letter-spacing:.01em; width:720px; }
+  .open { display:inline-block; margin-top:20px; font-size:22px; font-weight:800; color:#fff; background:var(--green); border-radius:30px; padding:8px 22px; }
+  .tiles { position:absolute; right:70px; top:56px; display:flex; gap:22px; align-items:flex-start; }
+  .tile { width:236px; height:300px; border:3px solid var(--ink); border-radius:16px; background:#fff; box-shadow:8px 8px 0 var(--grid);
+          display:flex; flex-direction:column; align-items:center; justify-content:space-between; padding:20px 0 16px; box-sizing:border-box; position:relative; }
+  .tile.small { width:170px; height:240px; margin-top:30px; }
+  .lbl { font-size:26px; font-weight:900; color:var(--ink); letter-spacing:.01em; }
+  .what { font-size:16px; color:var(--sub); font-weight:700; }
+  .main { position:absolute; top:-15px; left:16px; background:var(--ink); color:#fff; font-size:13px; font-weight:800; padding:3px 10px; border-radius:999px; letter-spacing:.06em; }
+  /* worthit: one expense row + satisfaction bar */
+  .w { width:196px; }
+  .row { display:flex; align-items:center; justify-content:space-between; border:2px solid #eee; border-radius:12px; padding:8px 10px; margin:6px 0; font-size:14px; font-weight:700; color:var(--ink); }
+  .row .b { display:flex; gap:5px; }
+  .row .b i { width:26px; height:26px; border-radius:8px; display:flex; align-items:center; justify-content:center; font-style:normal; font-size:14px; background:#f2f2f2; }
+  .row .b i.g { background:#16a37a; } .row .b i.r { background:#fde8ea; }
+  .sat { height:12px; border-radius:6px; background:linear-gradient(90deg,#34d399 0 60%,#c8ccd4 60% 84%,#f87171 84%); margin-top:10px; }
+  .pct { text-align:center; font-size:22px; font-weight:900; color:#0f9d6e; margin-top:6px; }
+  /* SHIORI: phone with day tabs */
+  .ph { width:132px; height:186px; border:6px solid var(--ink); border-radius:20px; background:#f4f7f6; overflow:hidden; }
+  .ph .bar { height:5px; background:linear-gradient(90deg,#00873C 0 25%,#D42E12 25% 50%,#1A5EB8 50% 75%,#8A5A2B 75%); }
+  .ph .t { font-size:12px; font-weight:900; color:var(--ink); padding:7px 8px 4px; line-height:1.3; }
+  .ph .days { display:flex; gap:3px; padding:0 6px; }
+  .ph .days i { font-style:normal; font-size:9px; font-weight:800; border:1px solid #ccd; border-radius:999px; padding:2px 5px; background:#fff; }
+  .ph .days i.on { background:var(--ink); color:#fff; border-color:var(--ink); }
+  .ph .now { margin:7px 6px; background:#14252E; color:#fff; border-radius:7px; font-size:9px; padding:6px; line-height:1.4; }
+  .ph .now b { color:#ffc56b; }
+  .ph .map { margin:0 6px; height:44px; border-radius:7px; background:#efe9dc; position:relative; }
+  .ph .map:before { content:""; position:absolute; left:10px; right:14px; top:26px; height:4px; background:#00873C; transform:rotate(-14deg); }
+  /* tools: grid of small squares */
+  .grid { display:grid; grid-template-columns:repeat(4, 24px); gap:7px; }
+  .grid i { width:24px; height:24px; border-radius:6px; border:2px solid var(--ink); background:#fff; }
+  .grid i.c { background:var(--green); border-color:var(--green); }
+  .n { font-size:34px; font-weight:900; color:var(--ink); line-height:1; }
 </style>
 </head>
 <body>
   <div class="card">
     <div class="left">
       <div class="name">Yuki<span>Dev</span></div>
-      <div class="tag">AI駆動開発で、現場の「めんどう」を小さな道具に。</div>
-      <div class="sub">AI-driven development: research → build → test with AI stand-ins → measure</div>
+      <div class="tag">使い続けられるサービスと、<br>現場の「めんどう」を減らす小さな道具を。</div>
+      <div class="sub">AI-driven development — products people keep using, and small tools.</div>
       <div class="open">📮 案件のご相談、受付中 / Open to work</div>
     </div>
     <div class="tiles">
-      <div class="tile"><div class="lbl">masume</div>
-        <div class="cells"><i></i><i></i><i class="on"></i><i></i><i></i></div>
-        <div class="what">Excel方眼紙に記入</div></div>
-      <div class="tile"><div class="lbl">kanjiframe</div>
-        <div class="term">0E<b>漢字</b>0F</div>
-        <div class="what">ホストの日本語を読む</div></div>
-      <div class="tile"><div class="lbl">tannimap</div>
-        <div class="bars"><div><i style="width:100%"></i></div><div><i class="s" style="width:35%"></i></div><div><i style="width:80%"></i></div><div><i class="s" style="width:60%"></i></div></div>
-        <div class="what">便覧で単位を照合</div></div>
+      <div class="tile"><div class="main">MAIN</div><div class="lbl" style="color:var(--pink)">worthit</div>
+        <div class="w">
+          <div class="row">推しのライブBD<span class="b"><i class="g">👍</i><i class="r">👎</i></span></div>
+          <div class="row">深夜の通販<span class="b"><i>👍</i><i class="r" style="background:#e5484d">👎</i></span></div>
+          <div class="sat"></div><div class="pct">満足度 71%</div>
+        </div>
+        <div class="what">満足度で家計を見直す</div></div>
+      <div class="tile"><div class="main">MAIN</div><div class="lbl" style="color:var(--teal)">SHIORI</div>
+        <div class="ph"><div class="bar"></div><div class="t">シンガポール<br>5日間のしおり</div>
+          <div class="days"><i class="on">DAY1</i><i>DAY2</i><i>DAY3</i></div>
+          <div class="now"><b>16:25着。</b>ホテル着は18:25前後。</div>
+          <div class="map"></div></div>
+        <div class="what">旅行会社の旅のしおり</div></div>
+      <div class="tile small"><div class="lbl" style="font-size:20px">small tools</div>
+        <div class="grid"><i class="c"></i><i></i><i class="c"></i><i></i><i></i><i class="c"></i><i></i><i class="c"></i><i class="c"></i><i></i><i class="c"></i><i></i></div>
+        <div class="n">12</div>
+        <div class="what">現場の小さな道具</div></div>
     </div>
   </div>
 </body>

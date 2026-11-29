@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="YukiDev — AI駆動開発で、現場の「めんどう」を小さな道具に。案件のご相談、受付中" width="100%">
+  <img src="assets/banner.png" alt="YukiDev — 使い続けられるサービス（worthit・SHIORI）と、現場の「めんどう」を減らす小さな道具を。案件のご相談、受付中" width="100%">
 </p>
 
 <p align="center">
@@ -22,6 +22,34 @@
   <img src="https://img.shields.io/badge/JavaScript-Node.js-339933?style=flat-square&logo=node.js&logoColor=white" alt="Node.js">
   <img src="https://img.shields.io/badge/TypeScript-React-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
 </p>
+
+## ⭐ メインのプロダクト
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-statement.jpg" alt="worthit の明細画面" width="48%"></a> <a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-advice.jpg" alt="worthit の月の振り返り" width="48%"></a><br><sub>画面は次の版（サンプルデータ）</sub>
+
+### [worthit](https://github.com/yukijames25/worthit)
+**満足度から、これからの買い物を最適化する家計簿。**<br>
+支出に 👍「買ってよかった」／👎「後悔」をワンタップで付けると、続けたい支出と控えたい支出が分かります。家族での共有、AI の家計相談、レシート画像、PDF レポートも入っています。<br>
+次の版（公開準備中）：月の振り返り、給与明細のチェック、銀行 CSV の取り込み、オフラインでも記録が消えない送信キュー。<br>
+<sub>A budget app built around purchase satisfaction, not just totals.</sub><br>
+<sub>React 19・Supabase（RLS）・Stripe・PWA</sub><br>
+▶ **[すぐ使う（ログインなしでも可）](https://worthit-sigma.vercel.app)**
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/shiori"><img src="https://raw.githubusercontent.com/yukijames25/shiori/main/assets/hero.png" alt="SHIORI"></a>
+
+### [SHIORI](https://github.com/yukijames25/shiori)
+**確定した手配を、電波なしで開ける 1 枚の旅のしおりに。**<br>
+旅行会社の担当者のための、しおり清書ツールです。AI に旅程を作らせず、時刻と料金のひとつひとつに出典を付け、出典のない値は「未確認」と出します。予約確認メールはこの PC の中で読み取り、前回のしおりの複製もできます。<br>
+<sub>Turn confirmed bookings into an offline itinerary — without letting AI invent times or prices.</sub><br>
+<sub>Node.js（依存なし）・ローカルの編集画面・同じしおりを作る操作 694 → 221</sub><br>
+▶ **[見本のしおりを開く](https://yukijames25.github.io/shiori/)**
+</td>
+</tr>
+</table>
 
 ## 🧰 こんな困りごとを、小さな道具で解決します
 
@@ -194,5 +222,4 @@ Google スプレッドシートの在庫表で、在庫より多い出庫・二�
 
 ## 🌱 Other things I made
 
-- **[worthit](https://github.com/yukijames25/worthit)** — 満足度（👍/👎）から、これからの買い物を最適化する家計簿。React 19 + Supabase。[Live demo](https://worthit-sigma.vercel.app)
 - **[groovebot](https://github.com/yukijames25/groovebot)** — アカペラや鼻歌に合わせてノるロボット。まずシミュレーターで、あとで実機へ。Python
