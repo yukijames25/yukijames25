@@ -33,6 +33,7 @@
 | Google フォーム・ドライブの共有ミスを先に見つけたい | [**miemie**](https://github.com/yukijames25/miemie)：読み取り専用の点検スクリプト | 正解表33件で誤報0、先生役の判断 15/17 → 12/12 |
 | PC の設定を点検して、報告書や依頼文まで作りたい | [**kenshin**](https://github.com/yukijames25/kenshin)：厚労省チェックリストの番号で点検 | 正解表 114/114、実機の PC でも確認 |
 | 個人情報を守りながら生成 AI を業務に使いたい | [**nanashi**](https://github.com/yukijames25/nanashi)：名簿で名前を伏せて戻す（[すぐ試せる](https://yukijames25.github.io/nanashi/)） | 名前が残った文章 7/10 → 初見のデータで 3/8・0/4 → さらに修正 |
+| ロボットのシミュレーション結果を、AI 任せにせず確かめたい | [**mjcheck**](https://github.com/yukijames25/mjcheck)：MuJoCo の結果を解析解と照合し、CAD 書き出しのミスを監査 | 転倒角の誤差 最大 0.11°、仕込んだ不具合 6/6 検出、Claude Code への依頼 3/3 |
 | AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
 
 ## 🤖 AI駆動開発の進め方
@@ -123,6 +124,18 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 ソフトの構成をパネルと矢印で設計し、そのまま Claude Code に部品ごとに作らせる・直させる。担当外への書き込みは書く前に止め、設計書や Kiro・Spec Kit 形式にも書き出す。<br>
 <sub>Design as panels and arrows, then let Claude Code build or fix each part, with a write guard.</sub><br>
 <sub>Node.js（依存なし）・Claude Code・ローカルの Web 画面</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/mjcheck"><img src="https://raw.githubusercontent.com/yukijames25/mjcheck/main/assets/hero.png" alt="mjcheck"></a>
+</td>
+<td width="50%" valign="top">
+
+**[mjcheck](https://github.com/yukijames25/mjcheck)**<br>
+MuJoCo で試したロボット設計（転倒角・アームの届く範囲・保持トルク）を、解析解と一つずつ突き合わせて検算する。単位・密度・慣性の設定など、CAD から書き出したモデルによくある誤りも見つける。<br>
+<sub>Verify MuJoCo robot designs against closed-form answers, and audit CAD exports.</sub><br>
+<sub>Python・MuJoCo・Claude Code スキル</sub>
 </td>
 </tr>
 </table>
