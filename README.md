@@ -10,6 +10,7 @@
 
 <p align="center">
   <a href="https://github.com/yukijames25/yukijames25/issues/new?template=work.yml"><img src="https://img.shields.io/badge/📮_案件のご相談-受付中-2f8f6b?style=for-the-badge" alt="案件のご相談 受付中"></a>
+  <a href="https://crowdworks.jp/public/employees/7355840"><img src="https://img.shields.io/badge/クラウドワークス-yukidev25-0068B7?style=for-the-badge" alt="クラウドワークス yukidev25"></a>
 </p>
 
 <p align="center">
@@ -48,7 +49,7 @@
 Excel・Google Workspace の自動化、データの変換・照合、生成 AI の業務への組み込み、PC や設定の点検、小さな社内ツールなどのご相談を受け付けています。
 
 - **[ご相談フォーム（GitHub Issue）](https://github.com/yukijames25/yukijames25/issues/new?template=work.yml)** — 公開される場なので、困りごとの概要だけを書いてください。詳しいお話は非公開の場でうかがいます。
-- **クラウドソーシング** — プロフィールを準備中です。
+- **[クラウドワークス（yukidev25）](https://crowdworks.jp/public/employees/7355840)** — 契約・お支払いまでサイトの中で完結します。非公開のメッセージでご相談いただけます。
 
 ## 🛠 Projects
 
