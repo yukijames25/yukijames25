@@ -48,6 +48,55 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 </tr>
 </table>
 
+### 🔒 現場の個人情報を守る道具
+
+<table>
+<tr>
+<td width="33%" valign="top">
+<a href="https://github.com/yukijames25/miemie"><img src="https://raw.githubusercontent.com/yukijames25/miemie/main/assets/hero.png" alt="miemie"></a>
+
+**[miemie](https://github.com/yukijames25/miemie)**<br>
+先生が、自分の Google フォームとドライブの共有ミス（結果の概要を表示など）を、配る前に自分で見つける。<br>
+<sub>Self-check your own Google Forms/Drive sharing. Read-only.</sub><br>
+<sub>Apps Script・読み取り専用・管理者権限なし</sub><br>
+📝 [Zenn](https://zenn.dev/yukidev25/articles/b4cfc808821815)
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/yukijames25/kenshin"><img src="https://raw.githubusercontent.com/yukijames25/kenshin/main/assets/hero.png" alt="kenshin"></a>
+
+**[kenshin](https://github.com/yukijames25/kenshin)**<br>
+診療所・薬局の PC を、厚労省のサイバーセキュリティ対策チェックリストの番号で点検する。<br>
+<sub>Read-only clinic PC check against Japan's MHLW checklist.</sub><br>
+<sub>PowerShell・ダブルクリック・事業者への依頼文つき</sub>
+</td>
+<td width="33%" valign="top">
+<a href="https://github.com/yukijames25/nanashi"><img src="https://raw.githubusercontent.com/yukijames25/nanashi/main/assets/hero.png" alt="nanashi"></a>
+
+**[nanashi](https://github.com/yukijames25/nanashi)**<br>
+名簿で児童・利用者の名前を伏せて AI に聞き、回答を元の名前に戻す。<br>
+<sub>Mask names from your roster before pasting into AI, then restore.</sub><br>
+<sub>1枚の HTML・通信なし</sub>
+</td>
+</tr>
+</table>
+
+### 🧩 AI と作るための道具
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/kumitate"><img src="https://raw.githubusercontent.com/yukijames25/kumitate/main/assets/hero.png" alt="kumitate"></a>
+</td>
+<td width="50%" valign="top">
+
+**[kumitate](https://github.com/yukijames25/kumitate)**<br>
+ソフトの構成をパネルと矢印で設計し、そのまま Claude Code に部品ごとに作らせる・直させる。担当外のファイルを触ったら知らせる。<br>
+<sub>Design as panels and arrows, then let Claude Code build or fix each part.</sub><br>
+<sub>Node.js（依存なし）・Claude Code・ローカルの Web 画面</sub>
+</td>
+</tr>
+</table>
+
 ## 📐 How I build
 
 作る前に調べます。作ったら「利用者役の AI」に実際の依頼だけを渡して使わせ、つまずいた所を直して測り直しています。
@@ -57,6 +106,9 @@ Excel方眼紙（神エクセル）の申請書を、AI が壊さずに読み書
 | **masume** | 実在の役所の様式に、上司の口頭の依頼どおり記入できるか | 正しい欄に入った事実 19/19 → 20/20、黙って誤記入 1 → 0 |
 | **kanjiframe** | 移行エンジニア役が、仕込んだデータの問題を見つけられるか | つまずき 10 → 3 → 1 件、問題の検出 3/4 → 4/4 |
 | **tannimap** | AI が初めて見る3大学の公開資料から、正しい規則を作れるか | 落とし穴 6/6・9/9・8/8、正解との一致 100% |
+| **miemie** | 先生役が、点検結果だけを見て、直すもの・残すものを正しく判断できるか | 正しく判断できた行 15/17 → 9/11 → 12/12、正解表 33件で誤報 0 |
+| **kenshin** | 事務長・薬剤師・院長役が、報告書だけでチェックリストを埋め、事業者に頼めるか | 設定の「いいえ」を全部見抜けた 3回とも、迷った点 9 → 6 → 6、正解表 114/114 |
+| **nanashi** | 先生役が自分で書いた名簿と文章で、名前が漏れないか | 名前が残った文章 7/10 → 初見のデータで 3/8・0/4 → 直して残る形は確認表示に出す |
 
 <sub>Research first, then let a stand-in user (an AI given only a real request) use the tool, fix where it stumbled, and measure again.</sub>
 
