@@ -28,15 +28,14 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-statement.jpg" alt="worthit の明細画面" width="48%"></a> <a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-advice.jpg" alt="worthit の月の振り返り" width="48%"></a><br><sub>画面は次の版（サンプルデータ）</sub>
+<a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-statement.jpg" alt="worthit の明細画面" width="48%"></a> <a href="https://worthit-sigma.vercel.app"><img src="assets/worthit-advice.jpg" alt="worthit の月の振り返り" width="48%"></a><br><sub>画面はサンプルデータ</sub>
 
 ### [worthit](https://github.com/yukijames25/worthit)
 **満足度から、これからの買い物を最適化する家計簿。**<br>
-支出に 👍「買ってよかった」／👎「後悔」をワンタップで付けると、続けたい支出と控えたい支出が分かります。家族での共有、AI の家計相談、レシート画像、PDF レポートも入っています。<br>
-次の版（公開準備中）：月の振り返り、給与明細のチェック、銀行 CSV の取り込み、オフラインでも記録が消えない送信キュー。<br>
+支出に 👍「買ってよかった」／👎「後悔」をワンタップで付けると、月の振り返りで「よかった買い物」「後悔した買い物」と満足度が出ます。給与明細のチェック、銀行・カードの CSV 取り込み（無料）、AI の家計相談も入っています。オフラインで付けた記録も、接続が戻れば自動で送られ、消えません。<br>
 <sub>A budget app built around purchase satisfaction, not just totals.</sub><br>
-<sub>React 19・Supabase（RLS）・Stripe・PWA</sub><br>
-▶ **[すぐ使う（ログインなしでも可）](https://worthit-sigma.vercel.app)**
+<sub>React 19・Supabase（RLS）・PWA・テスト 217 件・Pro（月額 ¥480）は準備中</sub><br>
+▶ **[デモを使う（ログインなしでも可）](https://worthit-sigma.vercel.app)**
 </td>
 <td width="50%" valign="top">
 <a href="https://github.com/yukijames25/shiori"><img src="https://raw.githubusercontent.com/yukijames25/shiori/main/assets/hero.png" alt="SHIORI"></a>
