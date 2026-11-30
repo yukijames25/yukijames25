@@ -58,7 +58,7 @@
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/yukijames25/karakuri"><img src="https://raw.githubusercontent.com/yukijames25/karakuri/main/docs/shots/viewer.png" alt="karakuri"></a>
+<a href="https://github.com/yukijames25/karakuri"><img src="https://raw.githubusercontent.com/yukijames25/karakuri/main/assets/hero.png" alt="karakuri"></a>
 
 **[karakuri](https://github.com/yukijames25/karakuri)**<br>
 AI が作った CAD（STEP）の<b>「どう動くのか」と「めり込み」</b>を、人が見て分かる形にする。姿勢違いの STEP から関節を自動で推定し、モーター → 歯車 → ラックのつながりと案内の長さを点検、めり込みを深刻な順に並べ、ブラウザで回して見せる。<br>
