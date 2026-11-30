@@ -65,6 +65,7 @@
 | スプレッドシートの在庫表が、入力ミスでいつの間にか狂う | [**zaikoban**](https://github.com/yukijames25/zaikoban)：入庫・出庫を検査してから台帳に足す Apps Script | 期末在庫 30/30、仕込んだ入力ミス 13/13 検出・誤停止 0、店主役の AI 43/45 → 45/45 |
 | AI に開発させても構成を崩したくない | [**kumitate**](https://github.com/yukijames25/kumitate)：構成図から Claude Code に部品ごとに作らせる | 担当外への書き込みを書く前に止める（本物の Claude Code で確認） |
 | 美容室で、なりたい髪型をうまく伝えられない | [**kamigata**](https://github.com/yukijames25/kamigata)：写真の上の線を「鎖骨下 2cm」などの言葉にしたオーダー票（[すぐ試せる](https://yukijames25.github.io/kamigata/)） | 代役テスト 5/5、目印の押し直しのずれ 最大 0.24cm、外への通信 0 件 |
+| 経費精算が、登録番号・税額の端数・宛名・二重申請で経理から差し戻され、何日も止まる | [**modoranu**](https://github.com/yukijames25/modoranu)：国税庁 Q&A（令和8年5月改訂）のルールで差し戻し点を提出前に洗い出す。2026年10月からの経過措置 70% にも対応（[すぐ試せる](https://yukijames25.github.io/modoranu/)） | 公式 Q&A の条件から決めた正解 44/44、通信なし |
 | 請求書のインボイス登録番号を、取引先ごとに確かめるのが手間 | [**toroku**](https://github.com/yukijames25/toroku)：国税庁の検査用数字の式で、打ち間違い・桁不足・全角・T 抜け・マスタとの不一致を一括チェック（[すぐ試せる](https://yukijames25.github.io/toroku/)） | テスト 37/37、1 万行を約 60 ms |
 | 「〇日以内」「〇営業日後」の期限を、祝日や年末年始で数え間違える | [**kijitsu**](https://github.com/yukijames25/kijitsu)：内閣府の祝日データで期限と営業日を数え、飛ばした日と根拠条文を出す（[すぐ試せる](https://yukijames25.github.io/kijitsu/)） | 手で決めた正解 29/29（GW・年末年始・閏年・応当日なし） |
 | 給与明細の数字が正しいか、自分では確かめられない | [**kyuyo-check**](https://github.com/yukijames25/kyuyo-check)：最低賃金・割増率・社会保険料率と突き合わせ、計算式と出典を付ける（[すぐ試せる](https://yukijames25.github.io/kyuyo-check/)） | 架空の明細 5 件に入れた差 6/6 検出・誤報0、最低賃金 47 都道府県を厚労省の表と照合 |
