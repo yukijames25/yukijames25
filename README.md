@@ -223,4 +223,5 @@ Google スプレッドシートの在庫表で、在庫より多い出庫・二�
 
 ## 🌱 Other things I made
 
+- **[kokuchi](https://github.com/yukijames25/kokuchi)** — 自分の開発物の告知を README から下書きし、予約して公式 X API で投稿する CLI。自動フォロー・いいね・リポストはしない。Node.js（依存なし）
 - **[groovebot](https://github.com/yukijames25/groovebot)** — アカペラや鼻歌に合わせてノるロボット。まずシミュレーターで、あとで実機へ。Python
