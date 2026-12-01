@@ -55,6 +55,11 @@
 
 <sub>AI に作らせたものを、AI 任せにせず確かめる道具です。Tools that verify what AI builds, instead of trusting it.</sub>
 
+**[toride（砦）](https://github.com/yukijames25/toride)** 🆕<br>
+古い COBOL のプログラムを Python / Java に移し、<b>元と同じ動作かを、本物の COBOL コンパイラ（cobc）の出力と数万件の入力で突き合わせて確かめる</b>ローカルのラボ。移行前後のセキュリティの差分、自分のアプリだけを対象にした攻撃テスト、個人の点検もつき、`toride migrate <dir>` の 1 コマンドで移行・検証・報告まで出る。<br>
+<sub>Migrate COBOL to Python / Java and check, against real cobc output, that nothing changed — a local lab with SAST diffs and self-only attack tests.</sub><br>
+<sub>Python・Java・GnuCOBOL・MIT・自作 24 本で 12/12 が同じ動作（AI のそのままの翻訳は 9/12）・第三者のプログラムは約 3 割が対象（限界も公開）</sub>
+
 <table>
 <tr>
 <td width="50%" valign="top">
