@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="YukiDev — 使い続けられるサービス（worthit・SHIORI）と、現場の「めんどう」を減らす小さな道具を。案件のご相談、受付中" width="100%">
+  <img src="assets/banner.png" alt="YukiDev — 使い続けられるサービス（worthit・SHIORI・toride）と、現場の「めんどう」を減らす小さな道具を。案件のご相談、受付中" width="100%">
 </p>
 
 <p align="center">
@@ -49,16 +49,25 @@
 ▶ **[見本のしおりを開く](https://yukijames25.github.io/shiori/)**
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/yukijames25/toride"><img src="https://raw.githubusercontent.com/yukijames25/toride/main/assets/hero.png" alt="toride"></a>
+</td>
+<td width="50%" valign="top">
+
+### [toride（砦）](https://github.com/yukijames25/toride) 🆕
+**古い COBOL を Python / Java へ移し、元と同じ動作かを本物のコンパイラで確かめる。**<br>
+移した後のプログラムと、cobc でコンパイルした元のプログラムを数万件の入力で動かし、出力をバイト単位で突き合わせます。移行前後のセキュリティの差分、自分のアプリだけを対象にした攻撃テストもつき、`toride migrate <dir>` の 1 コマンドで報告まで出ます。<br>
+<sub>Migrate COBOL to Python / Java and check, against real cobc output, that nothing changed.</sub><br>
+<sub>Python・Java・GnuCOBOL・MIT・自作 24 本で 12/12 が同じ動作（AI のそのままの翻訳は 9/12）・第三者のプログラムは約 3 割が対象（限界も公開）</sub><br>
+▶ **[リポジトリを見る](https://github.com/yukijames25/toride)**
+</td>
+</tr>
 </table>
 
 ## 🔥 注目のプロジェクト
 
 <sub>AI に作らせたものを、AI 任せにせず確かめる道具です。Tools that verify what AI builds, instead of trusting it.</sub>
-
-**[toride（砦）](https://github.com/yukijames25/toride)** 🆕<br>
-古い COBOL のプログラムを Python / Java に移し、<b>元と同じ動作かを、本物の COBOL コンパイラ（cobc）の出力と数万件の入力で突き合わせて確かめる</b>ローカルのラボ。移行前後のセキュリティの差分、自分のアプリだけを対象にした攻撃テスト、個人の点検もつき、`toride migrate <dir>` の 1 コマンドで移行・検証・報告まで出る。<br>
-<sub>Migrate COBOL to Python / Java and check, against real cobc output, that nothing changed — a local lab with SAST diffs and self-only attack tests.</sub><br>
-<sub>Python・Java・GnuCOBOL・MIT・自作 24 本で 12/12 が同じ動作（AI のそのままの翻訳は 9/12）・第三者のプログラムは約 3 割が対象（限界も公開）</sub>
 
 <table>
 <tr>
