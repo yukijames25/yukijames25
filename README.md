@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="YukiDev — 使い続けられるサービス（worthit・SHIORI・toride）と、現場の「めんどう」を減らす小さな道具を。案件のご相談、受付中" width="100%">
+  <img src="assets/banner.png" alt="YukiDev — 使い続けられるサービス（worthit・SHIORI・toride・どうでもいい研究所）と、現場の「めんどう」を減らす小さな道具を。案件のご相談、受付中" width="100%">
 </p>
 
 <p align="center">
@@ -52,15 +52,23 @@
 <tr>
 <td width="50%" valign="top">
 <a href="https://github.com/yukijames25/toride"><img src="https://raw.githubusercontent.com/yukijames25/toride/main/assets/hero.png" alt="toride"></a>
-</td>
-<td width="50%" valign="top">
 
-### [toride（砦）](https://github.com/yukijames25/toride) 🆕
+### [toride（砦）](https://github.com/yukijames25/toride)
 **古い COBOL を Python / Java へ移し、元と同じ動作かを本物のコンパイラで確かめる。**<br>
 移した後のプログラムと、cobc でコンパイルした元のプログラムを数万件の入力で動かし、出力をバイト単位で突き合わせます。移行前後のセキュリティの差分、自分のアプリだけを対象にした攻撃テストもつき、`toride migrate <dir>` の 1 コマンドで報告まで出ます。<br>
 <sub>Migrate COBOL to Python / Java and check, against real cobc output, that nothing changed.</sub><br>
 <sub>Python・Java・GnuCOBOL・MIT・自作 24 本で 12/12 が同じ動作（AI のそのままの翻訳は 9/12）・第三者のプログラムは約 3 割が対象（限界も公開）</sub><br>
 ▶ **[リポジトリを見る](https://github.com/yukijames25/toride)**
+</td>
+<td width="50%" valign="top">
+<a href="https://yukijames25.github.io/dodemo-lab/"><img src="https://yukijames25.github.io/dodemo-lab/icons/og.png" alt="どうでもいい研究所"></a>
+
+### [どうでもいい研究所](https://github.com/yukijames25/dodemo-lab) 🆕
+**中身はどうでもいい。出典はガチ。**<br>
+レバーをひくと、子ども向けの「へぇ〜、でもどうでもいい！」雑学が 1 つ出てくるサイトです。ぜんぶの雑学に出典 URL がつき、出典ページに本当に書いてあるかをスクリプトで全件確かめています。NASA・国土地理院・文部科学省のデータから「木星の直径は、地球 約11こ分！」のような比べっこも作ります。<br>
+<sub>A kids' trivia lab: pull the lever, get one useless fact — every fact links to a primary source. No generative AI.</sub><br>
+<sub>素の HTML/CSS/JS・生成 AI なし・PWA（オフライン可）・雑学 189 こ＋比べっこ 7,600 通り以上・出典 485 件を機械で確認</sub><br>
+▶ **[レバーをひいてみる](https://yukijames25.github.io/dodemo-lab/)**
 </td>
 </tr>
 </table>
