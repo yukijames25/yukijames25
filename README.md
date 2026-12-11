@@ -132,18 +132,6 @@ MuJoCo で試したロボット設計（転倒角・届く範囲・保持トル�
 <sub>1 枚の HTML・通信なし・tesseract.js（前処理つき）・[ブラウザで試す](https://yukijames25.github.io/kyuyo-check/)</sub>
 </td>
 </tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://yukijames25.github.io/bunshindan/"><img src="assets/bunshindan-hero.png" alt="ぶんしんだん"></a>
-
-**[ぶんしんだん](https://github.com/yukijames25/bunshindan)** 🆕<br>
-8 問に答えると、<b>実在する分子からあなたの「分身」</b>を 1 つ選ぶ化学式診断。友だちにリンクを送ると、2 人の分子を混ぜたときの反応が出る。架空の分子・反応は出さず、記録のない組み合わせは「記録された反応はありません」と出す。<br>
-<sub>Which real molecule are you? An 8-question quiz — every formula checked against PubChem, every reaction balanced and sourced.</sub><br>
-<sub>1 枚の HTML・サーバーなし・分子 25 種・反応 16 件・push のたびに PubChem と照合・[診断してみる](https://yukijames25.github.io/bunshindan/)</sub>
-</td>
-<td width="50%" valign="top">
-</td>
-</tr>
 </table>
 
 ## 🧰 こんな困りごとを、小さな道具で解決します
